@@ -1,0 +1,3 @@
+numpy
+matplotlib
+# PyKEP 2.6.4 instalohet nga conda-forge, sipas environment.yml.
